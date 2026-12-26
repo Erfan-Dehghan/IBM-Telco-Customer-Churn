@@ -1,0 +1,5 @@
+pandas
+scikit-learn
+jupyterpandas
+scikit-learn
+jupyter
