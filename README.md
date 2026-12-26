@@ -109,6 +109,6 @@ Open `notebooks/analysis.ipynb` and run the notebook cells.
 
 ## Author
 
-**Your Name**
+**Erfan Dehghan**
 
-GitHub: YOUR_GITHUB_PROFILE_URL
+GitHub: https://github.com/Erfan-Dehghan
